@@ -1,0 +1,5 @@
+{
+    "MonitorPath": "C:\\TestMonitor",
+    "ScanInterval": 5,
+    "Exclusions": [".tmp", ".log", ".crdownload", ".ini", "baseline.csv", "integrity_log.txt", "config.json"]
+}

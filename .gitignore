@@ -1,0 +1,7 @@
+# Ignore local FIM data
+baseline.csv
+integrity_log.txt
+
+# Ignore system/IDE files
+.vscode/
+*.tmp
